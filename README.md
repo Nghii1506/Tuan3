@@ -5,7 +5,7 @@
 - **MSSV:** 31241022898
 - **Lớp học phần:** 26C1INF50902701
 - **Website triển khai (Somee):** http://ptudw-31241022898.somee.com
-- **Repository GitHub:** 
+- **Repository GitHub:** https://github.com/Nghii1506/Tuan3/tree/MvcMovie_Core
 
 ---
 
