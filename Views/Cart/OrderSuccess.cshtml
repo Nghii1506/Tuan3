@@ -1,0 +1,25 @@
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<div class="text-center py-5">
+    <div class="card shadow-sm mx-auto" style="max-width: 600px;">
+        <div class="card-body p-5">
+            <h1 class="text-success mb-3">Đặt hàng thành công!</h1>
+            <p class="fs-5">Cảm ơn bạn đã mua sắm tại <strong>Cửa hàng Mỹ phẩm Chính hãng</strong>.</p>
+            <p class="text-muted">Mã đơn hàng của bạn là: <span class="badge bg-primary fs-6">#@ViewBag.OrderId</span></p>
+            <p>Hệ thống đã gửi thông tin chi tiết đơn hàng vào hộp thư Email của bạn.</p>
+
+            @if (ViewBag.EmailWarning != null)
+            {
+                <div class="alert alert-warning mt-3 text-start">
+                    @ViewBag.EmailWarning
+                </div>
+            }
+
+            <div class="mt-4">
+                <a asp-controller="Home" asp-action="Index" class="btn btn-primary px-4">Tiếp tục mua sắm</a>
+            </div>
+        </div>
+    </div>
+</div>
